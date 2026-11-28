@@ -24,7 +24,7 @@ export const PRICE_GROUPS = {
     { ml: 100, price: 300_000 },
   ],
   B: [
-    { ml: 10, price: 100_000 },
+    { ml: 10, price: 70_000 }, // 29.11.2026: владелец — 10 мл для всех ароматов 70 000 (было 100 000)
     { ml: 20, price: 150_000 },
     { ml: 30, price: 250_000 },
     { ml: 40, price: 300_000 },
@@ -298,10 +298,11 @@ export const products: Product[] = [
     brand: "Tiziana Terenzi",
     name: "Kirkè",
     priceGroup: null,
+    // 29.11.2026: владелец — 10 мл для всех ароматов 70 000. Другие объёмы появятся, когда будут цены.
+    volumes: [{ ml: 10, price: 70_000 }],
     aliases: ["Тициана Теренци", "Кирке", "Kirke"],
     published: true,
     photo: fragranticaPhoto("tiziana-terenzi-kirke", "Tiziana Terenzi Kirkè"),
-    // ВЛАДЕЛЬЦУ: Есть на постере, строки в таблице нет. Пока показывается «Уточнить цену».
   },
 ];
 
