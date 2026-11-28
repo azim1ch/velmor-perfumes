@@ -131,6 +131,72 @@ export const products: Product[] = [
     photo: fragranticaPhoto("dior-sauvage-eau-de-toilette", "Dior Sauvage Eau de Toilette"),
   },
 
+  // ---------- Добавлены 29.11.2026, сетка A по решению владельца ----------
+  {
+    slug: "louis-vuitton-imagination",
+    brand: "Louis Vuitton",
+    name: "Imagination",
+    priceGroup: "A",
+    aliases: ["LV", "Луи Виттон", "Имэджинейшн", "Имеджинейшн"],
+    published: true,
+    photo: fragranticaPhoto("louis-vuitton-imagination", "Louis Vuitton Imagination"),
+  },
+  {
+    slug: "le-labo-santal-33",
+    brand: "Le Labo",
+    name: "Santal 33",
+    priceGroup: "A",
+    aliases: ["Ле Лабо", "Сантал", "Santal33"],
+    published: true,
+    photo: fragranticaPhoto("le-labo-santal-33", "Le Labo Santal 33"),
+  },
+  {
+    slug: "creed-absolu-aventus",
+    brand: "Creed",
+    name: "Absolu Aventus",
+    priceGroup: "A",
+    aliases: ["Крид", "Авентус Абсолю", "Aventus Absolu"],
+    published: true,
+    photo: fragranticaPhoto("creed-absolu-aventus", "Creed Absolu Aventus"),
+    // ВЛАДЕЛЬЦУ: данные и фото — версия 2025 года. Если у вас лимитированная Absolu Aventus 2023, нужна другая страница Fragrantica.
+  },
+  {
+    slug: "bvlgari-tygar",
+    brand: "Bvlgari",
+    name: "Tygar",
+    priceGroup: "A",
+    aliases: ["Bulgari", "Булгари", "Тигар", "Tyger", "Le Gemme"],
+    published: true,
+    photo: fragranticaPhoto("bvlgari-tygar", "Bvlgari Tygar"),
+  },
+  {
+    slug: "lacoste-l1212-white",
+    brand: "Lacoste",
+    name: "L.12.12 White",
+    priceGroup: "A",
+    aliases: ["Лакост", "Lacoste white", "Blanc", "L.12.12 Blanc", "Бланк", "белый", "Eau de Lacoste", "L1212"],
+    published: true,
+    photo: fragranticaPhoto("lacoste-l1212-white", "Lacoste L.12.12 White"),
+  },
+  {
+    slug: "jean-paul-gaultier-le-male-elixir",
+    brand: "Jean Paul Gaultier",
+    name: "Le Male Elixir",
+    priceGroup: "A",
+    aliases: ["JPG", "Жан Поль Готье", "Готье", "Ле Маль", "Le Male"],
+    published: true,
+    photo: fragranticaPhoto("jean-paul-gaultier-le-male-elixir", "Jean Paul Gaultier Le Male Elixir"),
+  },
+  {
+    slug: "xerjoff-torino21",
+    brand: "Xerjoff",
+    name: "Torino21",
+    priceGroup: "A",
+    aliases: ["Ксерджофф", "Торино", "Torino 21"],
+    published: true,
+    photo: fragranticaPhoto("xerjoff-torino21", "Xerjoff Torino21"),
+  },
+
   // ---------- Сетка B ----------
   {
     slug: "louis-vuitton-ombre-nomade",
@@ -217,13 +283,13 @@ export const products: Product[] = [
     // ВЛАДЕЛЬЦУ: Фото «Allure Homme Sport All-Over Spray» относится к другому продукту — не использовать для этой позиции.
   },
   {
-    slug: "tom-ford-ombre",
+    slug: "tom-ford-ombre-leather",
     brand: "Tom Ford",
-    name: "Ombre",
+    name: "Ombré Leather",
     priceGroup: "B",
-    aliases: ["Том Форд"],
-    published: false,
-    // ВЛАДЕЛЬЦУ: ЧЕРНОВИК. В таблице указано только «Tom Ford Ombre» — уточнить полное название (например, Ombré Leather), затем published: true.
+    aliases: ["Том Форд", "Омбре Лезер", "Ombre Leather", "TF"],
+    published: true,
+    photo: fragranticaPhoto("tom-ford-ombre-leather", "Tom Ford Ombré Leather"),
   },
 
   // ---------- Без цены ----------
