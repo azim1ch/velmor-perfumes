@@ -7,6 +7,7 @@ import { getProduct, getVolumes } from "@/data/catalog";
 import { useLang } from "@/i18n/LangProvider";
 import { formatPrice, formatVolume } from "@/lib/format";
 import { useShop } from "@/store/ShopProvider";
+import { CommentsSection } from "./CommentsSection";
 import { FavoriteButton } from "./FavoriteButton";
 import { FragranceDetails } from "./FragranceDetails";
 import { ArrowIcon, BackIcon, CheckIcon, TelegramIcon } from "./Icons";
@@ -140,6 +141,7 @@ export function ProductDetail({ slug, initialMl }: { slug: string; initialMl: nu
       </div>
 
       <FragranceDetails slug={product.slug} />
+      <CommentsSection slug={product.slug} />
     </div>
   );
 }

@@ -7,3 +7,5 @@ node_modules
 # исходные материалы владельца (постеры, таблица цен) — сайту не нужны
 materials
 upload
+data
+OWNER_NOTES.md
